@@ -1,2 +1,3 @@
-- [介绍](https://github.com/Slowlyo/owl-admin/wiki/%E4%BB%8B%E7%BB%8D)
-    - [123]()
+- 入门
+    - [介绍](https://github.com/Slowlyo/owl-admin/wiki/%E4%BB%8B%E7%BB%8D)
+    - [安装](https://github.com/Slowlyo/owl-admin/wiki/%E5%AE%89%E8%A3%85)
